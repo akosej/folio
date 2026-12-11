@@ -1,0 +1,2 @@
+# GARE: la memoria compartida es de sólo añadir; al fusionar ramas se quedan los hechos de los dos lados.
+memory.md merge=union
